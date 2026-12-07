@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vasala Ajay — AI Scholar &amp; Software Developer | Portfolio</title>
+  <meta name="description" content="Portfolio of Vasala Ajay, B.Tech Artificial Intelligence student at Anurag University and IIT Madras BS Data Science scholar. Full-stack developer and competitive programmer.">
+  <meta name="author" content="Vasala Ajay">
+  <meta name="theme-color" content="#0a0d14">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://localhost:3000/">
+  <meta property="og:title" content="Vasala Ajay — AI Scholar &amp; Software Developer">
+  <meta property="og:description" content="Portfolio of Vasala Ajay, B.Tech Artificial Intelligence scholar at Anurag University and IIT Madras BS Data Science student. Creator of CryptoWallet and StudySync.">
+  <meta property="og:image" content="images/studysync-preview.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="http://localhost:3000/">
+  <meta name="twitter:title" content="Vasala Ajay — AI Scholar &amp; Software Developer">
+  <meta name="twitter:description" content="Portfolio of Vasala Ajay, B.Tech Artificial Intelligence scholar at Anurag University and IIT Madras BS Data Science student.">
+  <meta name="twitter:image" content="images/studysync-preview.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data: JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vasala Ajay",
+    "jobTitle": "AI Scholar & Software Developer",
+    "email": "mailto:vasalaajay36@gmail.com",
+    "telephone": "+917207323177",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hyderabad",
+      "addressCountry": "India"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Anurag University"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "IIT Madras"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Jawahar Navodaya Vidyalaya (JNV Adilabad)"
+      }
+    ],
+    "sameAs": [
+      "https://github.com/vasalaajay36",
+      "https://www.linkedin.com/in/vasala-ajay",
+      "https://leetcode.com/u/ajay_vasala_/",
+      "https://codeforces.com/profile/AjayVasala",
+      "https://www.codechef.com/users/ajay_d18",
+      "https://www.hackerrank.com/ajayvasala01",
+      "https://auth.geeksforgeeks.org/user/vasalaas94a/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Accessibility: Skip to Main Content Link -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- Fixed Fullscreen Canvas Background for Frame Scroll Animation -->
+  <canvas id="canvas" aria-hidden="true"></canvas>
+
+  <!-- Main Scrollable Content -->
+  <div class="page-container">
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="site-header" role="banner">
+      <div class="nav-container">
+        <a href="#home" class="brand-logo" aria-label="Vasala Ajay Home">Vasala Ajay</a>
+        
+        <!-- Mobile Navigation Toggle -->
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+
+        <nav class="nav-links" id="primary-navigation" role="navigation" aria-label="Primary navigation">
+          <a href="#home" class="nav-link active" data-section="home" aria-current="page">Home</a>
+          <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+          <a href="#coding-profiles" class="nav-link" data-section="coding-profiles">Profiles</a>
+          <a href="#contact" class="btn-pill btn-white nav-cta-btn">
+            <span>Get in touch</span>
+            <span class="btn-arrow-circle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" aria-label="Introduction">
+      <div class="hero-content">
+        <div class="hero-main-row">
+          <!-- Left Column -->
+          <div class="hero-left">
+            <p class="hero-eyebrow">Hey, I'm</p>
+            <h1 class="hero-title">
+              Vasala<br>Ajay
+            </h1>
+          </div>
+
+          <!-- Right Column -->
+          <div class="hero-right">
+            <!-- TODO: verify - Academic status: 3rd Year 1st Sem at Anurag University; verify expected graduation 2028 -->
+            <h2 class="hero-tagline">B.Tech AI Scholar &amp; Software Developer</h2>
+            <p class="hero-desc">Building intelligent software, Java full-stack systems, and algorithmic solutions. Studying Artificial Intelligence at Anurag University &amp; Data Science at IIT Madras.</p>
+          </div>
+        </div>
+
+        <!-- Bottom Pillars / Expertise -->
+        <div class="hero-pillars">
+          <div class="pillar-item">
+            <span class="pillar-num">#01</span>
+            <span class="pillar-name">Artificial Intelligence</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">#02</span>
+            <span class="pillar-name">Java Full-Stack Dev</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">#03</span>
+            <span class="pillar-name">Data Structures &amp; Algo</span>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">#04</span>
+            <span class="pillar-name">Data Science &amp; Analytics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Surface: Shielded Content Surface with Rich Dark Gradient Overlay -->
+    <main class="surface-container" id="main-content" role="main">
+
+      <!-- Academic Milestones & Credentials Bar -->
+      <section class="trust-bar" id="achievements" aria-label="Credentials and Certifications">
+        <div class="trust-wrapper">
+          <div class="trust-label">
+            Key Credentials &amp;<br>Academic Milestones
+          </div>
+          <div class="trust-logos">
+            <div class="logo-item">
+              <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Java Full-Stack <small class="edu-sub">Spring Boot · React · PostgreSQL · REST APIs</small></span>
+            </div>
+            <div class="logo-item">
+              <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <!-- TODO: verify - CGPA confirmation: site currently displays 8.56 / 10, resume states 8.63 / 10 -->
+              <span>Anurag University <small class="edu-sub">B.Tech AI · Expected 2028 · CGPA 8.56 / 10</small></span>
+            </div>
+            <div class="logo-item">
+              <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+              <span>IIT Madras <small class="edu-sub">BS Data Science (JEE Main Qualified)</small></span>
+            </div>
+            <div class="logo-item">
+              <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>JNV Adilabad <small class="edu-sub">XII: 87% · X: 86.8% · NMMS Scholar</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications Cards Block (Achievements Section) -->
+        <div class="certifications-block">
+          <div class="certifications-header">
+            <span class="badge-tag">OFFICIAL CERTIFICATIONS</span>
+            <h3 class="certifications-title">Verified Skill Accreditations</h3>
+          </div>
+          <div class="cert-cards-grid">
+            <!-- Cert 1: Python Using AI Workshop (AI For Techies / CertX) -->
+            <div class="cert-card">
+              <div class="cert-card-top">
+                <span class="cert-issuer">AI For Techies</span>
+                <span class="cert-year">2026</span>
+              </div>
+              <h4 class="cert-name">Python Using AI Workshop</h4>
+              <p class="cert-detail">Intensive technical workshop applying Python frameworks to generative AI, prompt-driven coding, and automated visualizations.</p>
+              <a href="certificates/python-using-ai-workshop.pdf" class="cert-verify-btn" target="_blank" rel="noopener noreferrer" aria-label="View Python Using AI Workshop Certificate PDF in new tab">
+                <span>View Certificate</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Cert 2: HackerRank Problem Solving -->
+            <div class="cert-card">
+              <div class="cert-card-top">
+                <span class="cert-issuer">HackerRank</span>
+                <span class="cert-year">2024</span>
+              </div>
+              <h4 class="cert-name">Problem Solving (Intermediate)</h4>
+              <p class="cert-detail">Standardized skill assessment covering data structures, algorithmic complexity, optimization, and edge-case handling.</p>
+              <a href="https://www.hackerrank.com/profile/ajayvasala01" class="cert-verify-btn" target="_blank" rel="noopener noreferrer" aria-label="View HackerRank Skill Certification Profile in new tab">
+                <span>View Certificate</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Cert 3: MindLuster Java Programming -->
+            <div class="cert-card">
+              <div class="cert-card-top">
+                <span class="cert-issuer">MindLuster</span>
+                <span class="cert-year">2026</span>
+              </div>
+              <h4 class="cert-name">Java Programming Easily</h4>
+              <p class="cert-detail">Verified course completion in core &amp; advanced Java programming fundamentals, OOP architecture, and enterprise software concepts.</p>
+              <a href="certificates/java-programming-certificate.jpg" class="cert-verify-btn" target="_blank" rel="noopener noreferrer" aria-label="View Java Programming Certificate in new tab">
+                <span>View Certificate</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Cert 4: EduSkills Python Full Stack -->
+            <div class="cert-card">
+              <div class="cert-card-top">
+                <span class="cert-issuer">EduSkills Academy</span>
+                <span class="cert-year">2026</span>
+              </div>
+              <h4 class="cert-name">Python Full Stack Internship</h4>
+              <p class="cert-detail">8-week industry credential covering responsive UI design, DOM manipulation, Django web services, SQL databases, and Git.</p>
+              <a href="certificates/eduskills-python-fullstack.pdf" class="cert-verify-btn" target="_blank" rel="noopener noreferrer" aria-label="View EduSkills Python Full Stack Internship Certificate PDF in new tab">
+                <span>View Certificate</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Cert 5: NPTEL Entrepreneurship -->
+            <article class="cert-card">
+              <div class="cert-card-top">
+                <span class="cert-issuer">NPTEL</span>
+                <span class="cert-category">Entrepreneurship</span>
+              </div>
+              <h4 class="cert-name">Entrepreneurship</h4>
+              <div class="cert-meta-list">
+                <p class="cert-meta-item"><span class="cert-meta-label">Issuing Platform:</span> NPTEL</p>
+                <p class="cert-meta-item"><span class="cert-meta-label">Category:</span> Entrepreneurship</p>
+              </div>
+              <a href="/certificates/nptel-entrepreneurship.pdf" class="cert-verify-btn" target="_blank" rel="noopener noreferrer" aria-label="View NPTEL Entrepreneurship Certificate PDF in new tab">
+                <span>View Certificate</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dedicated About Section -->
+      <section id="about" class="about-section" aria-label="About Vasala Ajay">
+        <div class="about-header">
+          <div class="about-left">
+            <span class="section-tag">About Vasala Ajay</span>
+            <h2 class="section-title">
+              B.Tech AI Student |<br>
+              Full-Stack Developer
+            </h2>
+          </div>
+          <div class="about-right">
+            <p class="about-statement">
+              Building practical software solutions through Java full-stack development, Artificial Intelligence, and problem-solving. Currently pursuing B.Tech in Artificial Intelligence at Anurag University and the BS Degree in Data Science at IIT Madras.
+            </p>
+            <div class="about-metrics">
+              <div class="metric-item">
+                <span class="metric-num">200+</span>
+                <span class="metric-lbl">Problems Solved Across Platforms</span>
+              </div>
+              <!-- TODO: verify - CGPA confirmation: site currently displays 8.56 / 10, resume states 8.63 / 10 -->
+              <div class="metric-item">
+                <span class="metric-num">8.56</span>
+                <span class="metric-lbl">Academic CGPA (3rd Year, 1st Sem)</span>
+              </div>
+              <!-- TODO: verify - production systems count -->
+              <div class="metric-item">
+                <span class="metric-num">2+</span>
+                <span class="metric-lbl">Production Full-Stack Systems</span>
+              </div>
+            </div>
+
+            <!-- Clear Categorized Skills Block (Added per requirements) -->
+            <div class="skills-showcase-block" aria-label="Technical Skills">
+              <h3 class="skills-block-title">Core Technical Capabilities</h3>
+              <div class="skills-categories-grid">
+                <!-- Category 1: Programming Languages -->
+                <div class="skill-category-card">
+                  <div class="category-header">
+                    <span class="category-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                    </span>
+                    <span class="category-name">Programming Languages</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-pill">Python</span>
+                    <span class="skill-pill">C</span>
+                    <span class="skill-pill">SQL</span>
+                    <span class="skill-pill">Java</span>
+                  </div>
+                </div>
+
+                <!-- Category 2: Libraries & Tools -->
+                <div class="skill-category-card">
+                  <div class="category-header">
+                    <span class="category-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </span>
+                    <span class="category-name">Libraries &amp; Toolchain</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-pill">NumPy</span>
+                    <span class="skill-pill">Matplotlib</span>
+                    <span class="skill-pill">Jupyter Notebook</span>
+                    <span class="skill-pill">VS Code</span>
+                    <span class="skill-pill">Git</span>
+                  </div>
+                </div>
+
+                <!-- Category 3: Core Computer Science -->
+                <div class="skill-category-card">
+                  <div class="category-header">
+                    <span class="category-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </span>
+                    <span class="category-name">Core Computer Science</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-pill">Data Structures</span>
+                    <span class="skill-pill">Algorithms</span>
+                    <span class="skill-pill">Object-Oriented Programming (OOP)</span>
+                  </div>
+                </div>
+
+                <!-- Category 4: Full-Stack Engineering -->
+                <div class="skill-category-card">
+                  <div class="category-header">
+                    <span class="category-icon" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    </span>
+                    <span class="category-name">Full-Stack &amp; Systems</span>
+                  </div>
+                  <div class="skill-tags">
+                    <span class="skill-pill">Java</span>
+                    <span class="skill-pill">Spring Boot</span>
+                    <span class="skill-pill">React</span>
+                    <span class="skill-pill">Node.js</span>
+                    <span class="skill-pill">PostgreSQL</span>
+                    <span class="skill-pill">REST APIs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta-group">
+              <div class="about-cta-text">
+                <span>Open to Internships</span>
+                <span class="sub-line">Remote &amp; On-site (Hyderabad)</span>
+              </div>
+              <a href="#contact" class="btn-pill btn-orange">
+                <span>Get in touch</span>
+                <span class="btn-arrow-circle-white" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dedicated Separate Featured Projects Section -->
+      <section id="projects" class="projects-section" aria-label="Featured Projects">
+        <div class="pill-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>FEATURED PROJECTS</span>
+        </div>
+
+        <div class="section-heading-wrap">
+          <div class="section-heading-left">
+            <h2 class="section-title">
+              Production Systems &amp;<br>
+              Full-Stack Applications
+            </h2>
+          </div>
+          <div class="section-heading-right">
+            <p class="section-subtext">
+              Independent architectures engineered with modern frameworks, robust backends, and responsive user experiences.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: CryptoWallet – Digital Wallet Management System -->
+          <article class="project-card">
+            <div class="card-inner">
+              <img src="images/digital-wallet-dashboard.png" alt="CryptoWallet Digital Wallet Management System dashboard showing transactions and balance" width="640" height="400" loading="lazy">
+            </div>
+            <div class="card-content">
+              <div class="card-tag-row">
+                <span class="card-badge live">Live App · Vercel Deployed</span>
+                <span class="card-year">2026</span>
+              </div>
+              <h3 class="project-title">CryptoWallet – Digital Wallet Management System</h3>
+              <p class="project-desc">
+                A full-stack digital wallet application that allows users to register, manage their wallets, view transactions, and transfer funds between users.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">Spring Boot</span>
+                <span class="tech-pill">React.js</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Vite</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://crypto-wallet-ajay-6a97.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+                <a href="https://github.com/vasalaajay36/digital-wallet-management-system" target="_blank" rel="noopener noreferrer" class="project-link-btn project-btn-secondary">
+                  <span>GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: StudySync – Student Productivity Platform -->
+          <article class="project-card">
+            <div class="card-inner">
+              <img src="images/studysync-preview.png" alt="StudySync student productivity platform dashboard" width="640" height="400" loading="lazy">
+            </div>
+            <div class="card-content">
+              <div class="card-tag-row">
+                <span class="card-badge live">Live App · Render Deployed</span>
+                <span class="card-year">2026</span>
+              </div>
+              <h3 class="project-title">StudySync – Student Productivity Platform</h3>
+              <p class="project-desc">
+                A student productivity platform to manage study sessions, subjects, tasks, and coding practice in one place.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">Spring Boot</span>
+                <span class="tech-pill">React.js</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Docker</span>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://studysync-hmji.onrender.com" target="_blank" rel="noopener noreferrer" class="project-link-btn project-btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+                <a href="https://github.com/vasalaajay36/studysync" target="_blank" rel="noopener noreferrer" class="project-link-btn project-btn-secondary">
+                  <span>GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Dedicated Separate Coding Profiles Section -->
+      <section id="coding-profiles" class="coding-profiles-section" aria-label="Competitive Programming Profiles">
+        <div class="pill-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>COMPETITIVE PROGRAMMING &amp; PROFILES</span>
+        </div>
+
+        <div class="section-heading-wrap">
+          <div class="section-heading-left">
+            <h2 class="section-title">
+              Algorithmic Mastery &amp;<br>
+              Competitive Profiles
+            </h2>
+          </div>
+          <div class="section-heading-right">
+            <p class="section-subtext">
+              Active problem solver applying optimal data structures, dynamic programming, and algorithmic design across top platforms.
+            </p>
+          </div>
+        </div>
+
+        <!-- 6 Profiles in 3 / 2 / 1 Responsive Grid -->
+        <div class="profiles-grid">
+          
+          <!-- Profile 1: LeetCode -->
+          <a href="https://leetcode.com/u/ajay_vasala_/" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View LeetCode profile for ajay_vasala_">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon leetcode-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.155A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">LeetCode</span>
+                  <span class="profile-sub">DSA &amp; Problem Solving</span>
+                </div>
+              </div>
+              <!-- TODO: verify - confirm handle trailing underscore -->
+              <span class="profile-handle">@ajay_vasala_</span>
+            </div>
+            <p class="profile-desc">Active problem solver tackling Trees, Graphs, Dynamic Programming, and time-space optimal algorithmic patterns.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">DSA &amp; Algorithmic Logic</span>
+              <span class="profile-link-label">View LeetCode ↗</span>
+            </div>
+          </a>
+
+          <!-- Profile 2: GitHub (Added per prompt) -->
+          <a href="https://github.com/vasalaajay36" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View GitHub profile for vasalaajay36">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon github-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">GitHub</span>
+                  <span class="profile-sub">Open Source Engineering</span>
+                </div>
+              </div>
+              <span class="profile-handle">@vasalaajay36</span>
+            </div>
+            <p class="profile-desc">Repository hub hosting full-stack projects, CryptoWallet digital wallet, StudySync, and algorithm implementations.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">Open Source Systems</span>
+              <span class="profile-link-label">View GitHub ↗</span>
+            </div>
+          </a>
+
+          <!-- Profile 3: Codeforces -->
+          <a href="https://codeforces.com/profile/AjayVasala" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View Codeforces profile for AjayVasala">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon codeforces-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M4.5 7.5a1.5 1.5 0 0 1 1.5 1.5v10.5a1.5 1.5 0 0 1-3 0V9a1.5 1.5 0 0 1 1.5-1.5zm7.5-4.5a1.5 1.5 0 0 1 1.5 1.5v15a1.5 1.5 0 0 1-3 0v-15A1.5 1.5 0 0 1 12 3zm7.5 7.5a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-3 0V12a1.5 1.5 0 0 1 1.5-1.5z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">Codeforces</span>
+                  <span class="profile-sub">Contest Problem Solving</span>
+                </div>
+              </div>
+              <span class="profile-handle">@AjayVasala</span>
+            </div>
+            <p class="profile-desc">Competitive contestant solving timed mathematical, greedy, and dynamic programming contest challenges.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">Rated Rounds</span>
+              <span class="profile-link-label">View Codeforces ↗</span>
+            </div>
+          </a>
+
+          <!-- Profile 4: CodeChef -->
+          <a href="https://www.codechef.com/users/ajay_d18" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View CodeChef profile for ajay_d18">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon codechef-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 Camel 11.99 2zm4.7 13.9a1.2 1.2 0 0 1-1.69.17l-3.21-2.48a.5.5 0 0 0-.6 0l-3.21 2.48a1.2 1.2 0 1 1-1.52-1.87l3.21-2.48a2.5 2.5 0 0 1 3.04 0l3.21 2.48c.53.4.61 1.15.17 1.7z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">CodeChef</span>
+                  <span class="profile-sub">Contest Division Rounds</span>
+                </div>
+              </div>
+              <span class="profile-handle">@ajay_d18</span>
+            </div>
+            <p class="profile-desc">Practicing timed contest rounds, Starters, and Division problem sets with rigorous algorithmic constraints.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">Starters Competitor</span>
+              <span class="profile-link-label">View CodeChef ↗</span>
+            </div>
+          </a>
+
+          <!-- Profile 5: HackerRank -->
+          <a href="https://www.hackerrank.com/ajayvasala01" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View HackerRank profile for ajayvasala01">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon hackerrank-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M12 0a12 12 0 1 0 12 12A12.014 12.014 0 0 0 12 0zm1.75 6.3h2.38v11.4h-2.38zm-5.88 0h2.38v11.4H7.87zm2.38 4.75h3.5v1.9h-3.5z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">HackerRank</span>
+                  <span class="profile-sub">Verified Skill Badges</span>
+                </div>
+              </div>
+              <span class="profile-handle">@ajayvasala01</span>
+            </div>
+            <p class="profile-desc">Skill Certified in Problem Solving and core computational paradigms with gold proficiency badges.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">Problem Solving Certified</span>
+              <span class="profile-link-label">View HackerRank ↗</span>
+            </div>
+          </a>
+
+          <!-- Profile 6: GeeksforGeeks -->
+          <a href="https://auth.geeksforgeeks.org/user/vasalaas94a/" target="_blank" rel="noopener noreferrer" class="profile-card" aria-label="View GeeksforGeeks profile for vasalaas94a">
+            <div class="profile-card-top">
+              <div class="profile-platform-wrap">
+                <span class="profile-platform-icon gfg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14.5h-2v-2h2v2zm0-4h-2V7h2v5.5z"/>
+                  </svg>
+                </span>
+                <div class="profile-header-meta">
+                  <span class="profile-platform">GeeksforGeeks</span>
+                  <span class="profile-sub">Computer Science &amp; DSA</span>
+                </div>
+              </div>
+              <span class="profile-handle">@vasalaas94a</span>
+            </div>
+            <p class="profile-desc">Practice hub for Core Computer Science, Object-Oriented Programming (OOP), and algorithmic problem solutions.</p>
+            <div class="profile-card-bottom">
+              <span class="profile-stat-badge">Core CS &amp; Algorithms</span>
+              <span class="profile-link-label">View GFG ↗</span>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- Ready to Collaborate & Contact Section -->
+      <section id="contact" class="contact-section" aria-label="Contact and Collaboration">
+        <div class="contact-header">
+          <div class="contact-title-wrap">
+            <h2 class="contact-title">
+              READY TO<br>
+              <span class="grow-highlight">COLLABORATE</span> OR HIRE AN<br>
+              AI DEVELOPER?
+            </h2>
+          </div>
+          <div class="contact-talk-badge">
+            <span class="badge-tag">OPEN TO INTERNSHIPS</span>
+            <p class="badge-sub">Actively seeking software engineering &amp; AI internship opportunities (Remote / On-site in Hyderabad).</p>
+          </div>
+        </div>
+
+        <!-- Direct Contact Info Pills -->
+        <div class="direct-contact-row">
+          <a href="mailto:vasalaajay36@gmail.com" class="contact-pill-link" aria-label="Send email to vasalaajay36@gmail.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            vasalaajay36@gmail.com
+          </a>
+          <a href="tel:+917207323177" class="contact-pill-link" aria-label="Call +91 7207323177">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            +91 7207323177
+          </a>
+          <a href="https://www.linkedin.com/in/vasala-ajay" target="_blank" rel="noopener noreferrer" class="contact-pill-link" aria-label="Visit LinkedIn profile">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            linkedin.com/in/vasala-ajay
+          </a>
+          <a href="https://github.com/vasalaajay36" target="_blank" rel="noopener noreferrer" class="contact-pill-link" aria-label="Visit GitHub profile">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            github.com/vasalaajay36
+          </a>
+          <span class="contact-pill-link" style="cursor: default;" aria-label="Location Hyderabad, India">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Hyderabad, India
+          </span>
+        </div>
+
+        <!-- Accessible Contact Form with Validation & Honeypot -->
+        <form class="contact-form" id="lead-form" novalidate>
+          
+          <!-- Honeypot Anti-Spam Field -->
+          <div class="hp-field" style="display: none;" aria-hidden="true">
+            <label for="form-honey">Leave this empty</label>
+            <input type="text" id="form-honey" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- Status Message Feedback Banner -->
+          <div id="form-status-banner" class="form-status-banner" role="status" aria-live="polite" style="display: none;"></div>
+
+          <div class="form-grid">
+            
+            <!-- Row 1 -->
+            <div class="form-group">
+              <label for="name">YOUR NAME*</label>
+              <input type="text" id="name" name="name" placeholder="Alex Morgan" autocomplete="name" required>
+              <span class="field-error" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">YOUR EMAIL*</label>
+              <input type="email" id="email" name="email" placeholder="alex@company.com" autocomplete="email" required>
+              <span class="field-error" id="email-error"></span>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="form-group">
+              <label for="number">PHONE / WHATSAPP</label>
+              <!-- Non-real placeholder per requirement -->
+              <input type="tel" id="number" name="number" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+            </div>
+
+            <div class="form-group">
+              <label for="company">ORGANIZATION / COMPANY</label>
+              <input type="text" id="company" name="company" placeholder="Startup / Tech Team / University" autocomplete="organization">
+            </div>
+
+            <!-- Row 3 -->
+            <div class="form-group select-group">
+              <label for="opportunity-type">OPPORTUNITY TYPE*</label>
+              <div class="select-wrap">
+                <select id="opportunity-type" name="opportunity_type" required>
+                  <option value="internship">Software Engineering Internship</option>
+                  <option value="ai-internship">AI / ML Internship</option>
+                  <option value="full-stack">Full-Stack Project Collaboration</option>
+                  <option value="freelance">Software / Web Development</option>
+                  <option value="general">Mentorship / General Discussion</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <div class="form-group select-group">
+              <label for="location-mode">PREFERRED ENGAGEMENT MODE</label>
+              <div class="select-wrap">
+                <select id="location-mode" name="location_mode">
+                  <option value="remote">Remote</option>
+                  <option value="hyderabad">On-site (Hyderabad)</option>
+                  <option value="hybrid">Hybrid</option>
+                  <option value="relocation">Open to Relocation</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Message Box: Proper Textarea with Min-Height 120px -->
+          <div class="form-group textarea-group" style="margin-top: 24px;">
+            <label for="message">MESSAGE / ROLE DETAILS*</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe the role, project, or problem you want to collaborate on..." required></textarea>
+            <span class="field-error" id="message-error"></span>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-footer">
+            <button type="submit" class="btn-pill btn-orange btn-submit" id="submit-btn">
+              <span id="submit-btn-text">Send Message</span>
+              <span class="btn-arrow-circle-white" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Footer Note (Shortened exactly per requirement) -->
+      <footer class="site-footer" role="contentinfo">
+        <p class="footer-text">
+          &copy; 2026 Vasala Ajay · B.Tech AI, Anurag University · Hyderabad, India
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Floating Brain / Back to Top Button -->
+  <a href="#home" class="floating-brain-btn" id="floating-btn" aria-label="Scroll back to top of page">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </a>
+
+  <!-- Central Profile Data Module -->
+  <script type="module" src="data/profile.js"></script>
+  <!-- Application Logic -->
+  <script src="script.js"></script>
+</body>
+</html>

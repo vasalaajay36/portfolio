@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/certificates/nptel-entrepreneurship.pdf",
+      "destination": "/public/certificates/nptel-entrepreneurship.pdf"
+    }
+  ]
+}

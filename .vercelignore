@@ -1,0 +1,22 @@
+.DS_Store
+audit_screenshots
+screenshot_*.png
+test_*.png
+capture_*.js
+capture_*.py
+check_*.js
+debug_page.js
+generate_final_audits.js
+build_icon.py
+create_desktop_launcher.py
+AppIcon.icns
+animation.webp
+certificates/*.png
+certificates/JAVA CERTIFICATE.jpg
+certificates/mindluster-java-certificate.pdf
+images/project-*.jpg
+images/digital-wallet-add-money.png
+images/digital-wallet-login.png
+images/digital-wallet-preview.jpg
+images/digital-wallet-transactions.png
+images/portfolio-preview.jpg
