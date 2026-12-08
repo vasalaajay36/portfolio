@@ -58,7 +58,7 @@ export const profileData = {
       institution: "Jawahar Navodaya Vidyalaya (JNV Adilabad)",
       degree: "Class XII (Senior Secondary) & Class X (Secondary)",
       year: "CBSE Board",
-      details: "XII: 87% · X: 86.8% · NMMS National Scholar (2019–2020)."
+      details: "XII: 87% · X: 86.8%."
     }
   ],
 
@@ -72,8 +72,8 @@ export const profileData = {
     {
       id: "nmms",
       badge: "Government Scholarship",
-      title: "NMMS National Scholar (2019–2020)",
-      desc: "Awarded the National Means-cum-Merit Scholarship (NMMS) for academic distinction and competitive problem-solving aptitude."
+      title: "NMMS National Scholar (8th Class · 2019–2020)",
+      desc: "Awarded the National Means-cum-Merit Scholarship (NMMS) in 8th class for academic distinction and competitive problem-solving aptitude."
     }
   ],
 
